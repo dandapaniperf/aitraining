@@ -1,0 +1,3 @@
+[submodule "ragdoc"]
+	path = ragdoc
+	url = https://github.com/dandapaniperf/aitraining.git
